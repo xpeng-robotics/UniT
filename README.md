@@ -330,7 +330,7 @@ Per-task numbers are in [`docs/evaluation_id_results.md`](docs/evaluation_id_res
 
 ## Citation
 
-If you find this work useful, please cite:
+If you find this work useful, please cite the UniT paper below. You can also [download the canonical BibTeX](https://xpeng-robotics.github.io/unit/UniT.bib) or use GitHub’s **Cite this repository** button.
 
 ```bibtex
 @article{chen2026unit,
